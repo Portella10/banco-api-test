@@ -15,8 +15,6 @@ export const options = {
 };
 
 export default function () {
-  postLogin.username = "junior.lima";
-  console.log(postLogin);
   const url = "http://localhost:3000/login";
   const payload = JSON.stringify(postLogin);
 
